@@ -184,8 +184,8 @@ No fim da jornada, você consegue:
 Faço infraestrutura porque gosto da parte chata: a que ninguém vê funcionar, mas todo mundo sente quando quebra. Acredito em automação pragmática, observabilidade como cultura e documentação escrita para humanos.
 
 - 📫 **E-mail:** [contato.b.info@gmail.com](mailto:contato.b.info@gmail.com)
-- 💼 **LinkedIn:** *em breve*
-- 🐙 **GitHub:** *em breve*
+- 💼 **LinkedIn:** [linkedin.com/in/jhowsantos1999](https://www.linkedin.com/in/jhowsantos1999/)
+- 🐙 **GitHub:** [github.com/J0wSSilva](https://github.com/J0wSSilva)
 
 Este projeto é resultado de horas de leitura de docs, troubleshooting real (veja a seção de armadilhas de cada fase) e uma obsessão saudável por fazer as coisas direito da primeira vez.
 
