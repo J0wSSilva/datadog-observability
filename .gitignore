@@ -1,0 +1,31 @@
+# Secrets / credenciais — NUNCA commitar
+.env
+.env.*
+*.key
+*.pem
+*.ppk
+credentials
+.aws/
+.datadog/
+
+# Variáveis locais
+DD_API_KEY*
+DD_APP_KEY*
+
+# Terraform state (contém secrets)
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Logs e backups
+*.log
+*.bak
+*.backup
+
+# SO / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
