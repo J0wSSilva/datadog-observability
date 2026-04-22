@@ -2,7 +2,7 @@
 
 > *"Pipeline verde não significa pipeline saudável. Ele pode estar passando, mas levando 18 minutos quando antes levava 6. Sem visibilidade, você só percebe quando alguém reclama."*
 
-⏱️ **Tempo real:** 20–30 minutos · 👤 **Por:** Jonathan Santos Silva · 📦 **Depende de:** [Fase 01](../fase-01-fundacao/README.md) ✅
+⏱️ **Tempo real:** 20–30 minutos · 👤 **Por:** [Jonathan Santos Silva](https://www.linkedin.com/in/jhowsantos1999/) · 📦 **Depende de:** [Fase 01](../fase-01-fundacao/README.md) ✅
 
 ---
 

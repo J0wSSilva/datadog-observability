@@ -2,7 +2,7 @@
 
 > *"CPU alta no banco raramente é o problema — é o sintoma. O problema está escondido numa query que está lockando tabela há 40 minutos. CloudWatch não te mostra isso. DBM mostra."*
 
-⏱️ **Tempo real:** 30–45 minutos · 👤 **Por:** Jonathan Santos Silva · 📦 **Depende de:** [Fase 01](../fase-01-fundacao/README.md) ✅
+⏱️ **Tempo real:** 30–45 minutos · 👤 **Por:** [Jonathan Santos Silva](https://www.linkedin.com/in/jhowsantos1999/) · 📦 **Depende de:** [Fase 01](../fase-01-fundacao/README.md) ✅
 
 ---
 

@@ -2,7 +2,7 @@
 
 > *"Antes de instalar qualquer Agent, plantar qualquer tag ou desenhar qualquer dashboard, precisamos de uma coisa: uma ponte confiável entre a AWS e o Datadog."*
 
-⏱️ **Tempo real:** 30–45 minutos · 👤 **Por:** Jonathan Santos Silva · 📦 **Dependências:** nenhuma
+⏱️ **Tempo real:** 30–45 minutos · 👤 **Por:** [Jonathan Santos Silva](https://www.linkedin.com/in/jhowsantos1999/) · 📦 **Dependências:** nenhuma
 
 ---
 

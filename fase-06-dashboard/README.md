@@ -2,7 +2,7 @@
 
 > *"Um dashboard bom responde três perguntas em cinco segundos: está tudo bem? Se não está, onde? E quão ruim é?"*
 
-⏱️ **Tempo real:** 45–60 minutos · 👤 **Por:** Jonathan Santos Silva · 📦 **Depende de:** Fases [02](../fase-02-ec2/README.md), [03](../fase-03-rds/README.md), [04](../fase-04-github-actions/README.md) e [05](../fase-05-cloudflare-rum/README.md) ✅
+⏱️ **Tempo real:** 45–60 minutos · 👤 **Por:** [Jonathan Santos Silva](https://www.linkedin.com/in/jhowsantos1999/) · 📦 **Depende de:** Fases [02](../fase-02-ec2/README.md), [03](../fase-03-rds/README.md), [04](../fase-04-github-actions/README.md) e [05](../fase-05-cloudflare-rum/README.md) ✅
 
 ---
 

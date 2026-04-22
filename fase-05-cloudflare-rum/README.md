@@ -2,7 +2,7 @@
 
 > *"Seu p95 de API é 80ms. Seu frontend demora 6 segundos para renderizar a primeira tela. Os dois são verdades ao mesmo tempo — e só o RUM te conta a segunda."*
 
-⏱️ **Tempo real:** 30–40 minutos · 👤 **Por:** Jonathan Santos Silva · 📦 **Depende de:** [Fase 01](../fase-01-fundacao/README.md) ✅ + site no Cloudflare Pages
+⏱️ **Tempo real:** 30–40 minutos · 👤 **Por:** [Jonathan Santos Silva](https://www.linkedin.com/in/jhowsantos1999/) · 📦 **Depende de:** [Fase 01](../fase-01-fundacao/README.md) ✅ + site no Cloudflare Pages
 
 ---
 

@@ -2,7 +2,7 @@
 
 > *"O Agent é o sensor. Sem ele, o Datadog só enxerga o que a AWS conta pelo CloudWatch — e o CloudWatch conta muito pouco."*
 
-⏱️ **Tempo real:** 45–60 minutos por instância · 👤 **Por:** Jonathan Santos Silva · 📦 **Depende de:** [Fase 01](../fase-01-fundacao/README.md) ✅
+⏱️ **Tempo real:** 45–60 minutos por instância · 👤 **Por:** [Jonathan Santos Silva](https://www.linkedin.com/in/jhowsantos1999/) · 📦 **Depende de:** [Fase 01](../fase-01-fundacao/README.md) ✅
 
 ---
 

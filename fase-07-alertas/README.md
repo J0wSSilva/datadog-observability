@@ -2,7 +2,7 @@
 
 > *"O pior alerta não é o falso positivo. É o verdadeiro positivo que virou ruído porque você teve mil falsos antes."*
 
-⏱️ **Tempo real:** 30 minutos · 👤 **Por:** Jonathan Santos Silva · 📦 **Depende de:** [Fase 06](../fase-06-dashboard/README.md) ✅
+⏱️ **Tempo real:** 30 minutos · 👤 **Por:** [Jonathan Santos Silva](https://www.linkedin.com/in/jhowsantos1999/) · 📦 **Depende de:** [Fase 06](../fase-06-dashboard/README.md) ✅
 
 ---
 
